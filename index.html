@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Mini Pokédex</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Ajoutez ici la fonte Pokemon_Solid.ttf via @font-face dans le CSS -->
+</head>
+<body>
+    <header>
+        <!-- Titre principal du Pokédex avec la police spéciale -->
+        <h1 class="pokedex-title">Le Mini Pokédex</h1>
+    </header>
+    <main>
+        <!-- Formulaire de recherche d'un Pokémon par ID (1 à 898) -->
+        <form id="search-form">
+            <label for="pokemon-id">ID du Pokémon (de 1 à 898) :</label>
+            <input type="number" id="pokemon-id" name="pokemon-id" min="1" max="898" required>
+            <button type="submit">Chercher</button>
+        </form>
+        <!-- Conteneur d'affichage des informations du Pokémon (caché par défaut) -->
+        <div id="pokemon-container" class="pokemon-container" style="display:none;">
+            <div class="pokemon-info">
+                <!-- Nom et ID du Pokémon (en français) -->
+                <h2 id="pokemon-name"></h2>
+                <!-- Barre de progression du taux de capture -->
+                <div id="capture-bar" class="capture-bar"></div>
+                <!-- Taux de capture en pourcentage -->
+                <div id="pokemon-capture"></div>
+                <!-- Famille du Pokémon (en français) -->
+                <div id="pokemon-family"></div>
+                <!-- Description du Pokémon (en français) -->
+                <div id="pokemon-description"></div>
+            </div>
+            <!-- Image officielle du Pokémon -->
+            <div class="pokemon-image">
+                <img id="pokemon-img" src="" alt="Image du Pokémon">
+            </div>
+        </div>
+        <!-- Message d'erreur affiché en cas de problème ou d'ID invalide -->
+        <div id="error-message" class="error-message"></div>
+    </main>
+    <!-- Script principal pour la logique du Pokédex -->
+    <script src="js/script.js"></script>
+</body>
+</html>
